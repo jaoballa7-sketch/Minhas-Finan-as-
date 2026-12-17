@@ -1,0 +1,13 @@
+{
+  "id":"./",
+  "name":"Minhas Finanças 2",
+  "short_name":"Finanças 2",
+  "description":"Controle financeiro pessoal independente.",
+  "lang":"pt-BR",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#f3f5f2",
+  "theme_color":"#173c32",
+  "icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
